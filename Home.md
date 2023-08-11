@@ -12,3 +12,9 @@ Joskus on tarpeen tehdä yksityiskohtaisia käyttöohjeita, joissa kaikki työva
 RAM | 4 GB
 FDD | 60 GB
 CPU Core | 4
+
+```powershell
+$Tiedosto = "C:\Users\ADM\Documents\newusers.csv
+$UudetKäyttäjät = Get- ADUser -filter *
+
+```
